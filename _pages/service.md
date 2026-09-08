@@ -19,10 +19,10 @@ nav_order: 3
 
 <ul>
     <li>IEEE Transactions on Knowledge and Data Engineering (TKDE)</li>
-    <li>IEEE Transactions on Services Computing (TOSC)</li>
-    <li>The VLDB Journal</li>
-    <li>Distributed and Parallel Databases</li>
-    <li>World Wide Web Journal (WWWJ)</li>
+    <li>IEEE Transactions on Services Computing (TSC)</li>
+    <li>The VLDB Journal (VLDBJ)</li>
+    <li>Distributed and Parallel Databases (DAPD)</li>
+    <li>World Wide Web Journal</li>
 </ul>
 
 ### Other
