@@ -28,8 +28,8 @@ details.bib pre {
 <ol>
 <li>
 <ins>Tenindra Abeywickrama</ins>, Muhammad Aamir Cheema, and Sabine Storandt.
-<br><i>COL-Trees: Efficient Hierarchical Object Search in Road Networks.</i>
-<br>Under review in <i>Artificial Intelligence</i> (Invited). <!-- <span style='color: #D32F2F;'>Invited Paper - Award Track</span>  --> [<a href='https://bitbucket.org/tenindra/rn-obj-search'>Code</a>] [<a href='https://arxiv.org/abs/2601.22183'>Paper</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@article{abey2026coltrees,
+<br><i>COL-Trees: Efficient Hierarchical Object Search in Spatial Networks.</i>
+<br>Under review in <i>Artificial Intelligence</i> (Invited). <!-- <span style='color: #D32F2F;'>Invited Paper - Award Track</span>  --> [<a href='https://github.com/tenindra/rn-obj-search'>Code</a>] [<a href='https://arxiv.org/abs/2601.22183'>Paper</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@article{abey2026coltrees,
   title   = {{COL-Trees}: Efficient Hierarchical Object Search in Road Networks},
   author  = {Abeywickrama, Tenindra and Cheema, Muhammad Aamir and Storandt, Sabine},
   journal = {arXiv preprint arXiv:2601.22183},
