@@ -41,7 +41,6 @@ details.bib pre {
   title   = {{COL-Trees}: Efficient Hierarchical Object Search in Spatial Networks},
   author  = {Abeywickrama, Tenindra and Cheema, Muhammad Aamir and Storandt, Sabine},
   journal = {Artificial Intelligence},
-  year    = {2026},
   note    = {To appear}
 }</code></pre>{% endraw %}</details>
 </li>
@@ -139,7 +138,7 @@ details.bib pre {
 <li>
 <b><span style='color: #55789B;'>VLDB 2016:</span></b> <ins>Tenindra Abeywickrama</ins>, Muhammad Aamir Cheema, and David Taniar.
 <br><i>K-Nearest Neighbors on Road Networks: A Journey in Experimentation and In-Memory Implementation.</i>
-<br>Proc. of the VLDB Endowment Vol 9. [<a href='https://github.com/tenindra/RN-kNN-Exp'>Code</a>] [<a href='https://tenindra.com/assets/pdf/2016_VLDB_kNN.pdf'>Paper</a>] [<a href='http://arxiv.org/abs/1601.01549'>Extended Version</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@article{abey2016knn,
+<br>Proc. of the VLDB Endowment Vol 9. [<a href='https://github.com/tenindra/RN-kNN-Exp'>Code</a>] [<a href='https://tenindra.com/assets/pdf/2016_VLDB_kNN.pdf'>Paper</a>] [<a href='https://arxiv.org/abs/1601.01549'>Extended Version</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@article{abey2016knn,
   title   = {{K}-Nearest Neighbors on Road Networks: A Journey in Experimentation and In-Memory Implementation},
   author  = {Abeywickrama, Tenindra and Cheema, Muhammad Aamir and Taniar, David},
   journal = {Proceedings of the VLDB Endowment},
@@ -159,7 +158,7 @@ details.bib pre {
 <li>
 <b><span style='color: #55789B;'>SOCS 2026 (Extended Abstract):</span></b> <ins>Tenindra Abeywickrama</ins>, Muhammad Aamir Cheema, and Sabine Storandt.
 <br><i>COL-Trees: Efficient Hierarchical Object Search in Road Networks (Extended Abstract).</i>
-<br>Proc. of the 19th Annual Symposium on Combinatorial Search <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@inproceedings{abey2018knn,
+<br>Proc. of the 19th Annual Symposium on Combinatorial Search <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@inproceedings{abey2026coltrees_ea,
   title     = {{COL-Trees}: Efficient Hierarchical Object Search in Road Networks (Extended Abstract)},
   author    = {Abeywickrama, Tenindra and Cheema, Muhammad Aamir and Storandt, Sabine},
   booktitle = {Proceedings of the 19th Annual Symposium on Combinatorial Search},
