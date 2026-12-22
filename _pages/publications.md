@@ -35,7 +35,7 @@ details.bib pre {
 <ol>
 
 <li>
-<ins>Tenindra Abeywickrama</ins>, Muhammad Aamir Cheema, and Sabine Storandt.
+<b><span style='color: #55789B;'>AIJ:</span></b> <ins>Tenindra Abeywickrama</ins>, Muhammad Aamir Cheema, and Sabine Storandt.
 <br><i>COL-Trees: Efficient Hierarchical Object Search in Spatial Networks.</i>
 <br>Artificial Intelligence (To appear). <b><span style='color: #D32F2F;'>Invited (Award Track)</span></b>  [<a href='https://github.com/tenindra/rn-obj-search'>Code</a>] [<a href='https://arxiv.org/abs/2601.22183'>Paper</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@article{abey2026coltrees,
   title   = {{COL-Trees}: Efficient Hierarchical Object Search in Spatial Networks},
@@ -110,7 +110,7 @@ details.bib pre {
 </li>
 
 <li>
-<b><span style='color: #55789B;'>TKDE 2020:</span></b> <ins>Tenindra Abeywickrama</ins>, Muhammad Aamir Cheema, and Arijit Khan
+<b><span style='color: #55789B;'>TKDE:</span></b> <ins>Tenindra Abeywickrama</ins>, Muhammad Aamir Cheema, and Arijit Khan
 <br><i>K-SPIN: Efficiently Processing Spatial Keyword Queries on Road Networks.</i>
 <br>IEEE Transactions on Knowledge and Data Engineering, 32(5):983–997 [<a href='https://tenindra.com/assets/pdf/2019_TKDE_KSPIN.pdf'>Paper</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@article{abey2020kspin,
   title   = {{K-SPIN}: Efficiently Processing Spatial Keyword Queries on Road Networks},
