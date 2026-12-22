@@ -23,25 +23,28 @@ details.bib pre {
 }
 </style>
 
+<!--
 ### Preprints
 
 <ol>
-<li>
-<ins>Tenindra Abeywickrama</ins>, Muhammad Aamir Cheema, and Sabine Storandt.
-<br><i>COL-Trees: Efficient Hierarchical Object Search in Spatial Networks.</i>
-<br>Under review in <i>Artificial Intelligence</i> (Invited). <!-- <span style='color: #D32F2F;'>Invited Paper - Award Track</span>  --> [<a href='https://github.com/tenindra/rn-obj-search'>Code</a>] [<a href='https://arxiv.org/abs/2601.22183'>Paper</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@article{abey2026coltrees,
-  title   = {{COL-Trees}: Efficient Hierarchical Object Search in Road Networks},
-  author  = {Abeywickrama, Tenindra and Cheema, Muhammad Aamir and Storandt, Sabine},
-  journal = {arXiv preprint arXiv:2601.22183},
-  year    = {2026},
-  note    = {Under Review in Artificial Intelligence}
-}</code></pre>{% endraw %}</details>
-</li>
 </ol>
+-->
 
 ### Refereed Journal and Conference Papers
 
 <ol>
+
+<li>
+<ins>Tenindra Abeywickrama</ins>, Muhammad Aamir Cheema, and Sabine Storandt.
+<br><i>COL-Trees: Efficient Hierarchical Object Search in Spatial Networks.</i>
+<br>Artificial Intelligence (To appear). <b><span style='color: #D32F2F;'>Invited (Award Track)</span></b>  [<a href='https://github.com/tenindra/rn-obj-search'>Code</a>] [<a href='https://arxiv.org/abs/2601.22183'>Paper</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@article{abey2026coltrees,
+  title   = {{COL-Trees}: Efficient Hierarchical Object Search in Spatial Networks},
+  author  = {Abeywickrama, Tenindra and Cheema, Muhammad Aamir and Storandt, Sabine},
+  journal = {Artificial Intelligence},
+  year    = {2026},
+  note    = {To appear}
+}</code></pre>{% endraw %}</details>
+</li>
 
 <li>
 <b><span style='color: #55789B;'>CP 2026:</span></b> Rick S. H. Willemsen, <ins>Tenindra Abeywickrama</ins>, Ramu Anandakrishnan
@@ -98,7 +101,7 @@ details.bib pre {
 <li>
 <b><span style='color: #55789B;'>ICAPS 2020:</span></b> <ins>Tenindra Abeywickrama</ins>, Muhammad Aamir Cheema, and Sabine Storandt.
 <br><i>Hierarchical Graph Traversal for Aggregate k Nearest Neighbors Search in Road Networks.</i>
-<br>Proc. of the 30th International Conference on Automated Planning and Scheduling. <b><span style='color: #D32F2F;'>Outstanding Paper Award</span></b> [<a href='https://bitbucket.org/tenindra/rn-obj-search'>Code</a>] [<a href='https://tenindra.com/assets/pdf/2020_ICAPS_AKNN.pdf'>Paper</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@inproceedings{abey2020hierarchical,
+<br>Proc. of the 30th International Conference on Automated Planning and Scheduling. <b><span style='color: #D32F2F;'>Outstanding Paper Award</span></b> [<a href='https://github.com/tenindra/rn-obj-search'>Code</a>] [<a href='https://tenindra.com/assets/pdf/2020_ICAPS_AKNN.pdf'>Paper</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@inproceedings{abey2020hierarchical,
   title     = {Hierarchical Graph Traversal for Aggregate k Nearest Neighbors Search in Road Networks},
   author    = {Abeywickrama, Tenindra and Cheema, Muhammad Aamir and Storandt, Sabine},
   booktitle = {Proceedings of the 30th International Conference on Automated Planning and Scheduling},
@@ -124,7 +127,7 @@ details.bib pre {
 <li>
 <b><span style='color: #55789B;'>DASFAA 2017:</span></b> <ins>Tenindra Abeywickrama</ins> and Muhammad Aamir Cheema.
 <br><i>Efficient Landmark-Based Candidate Generation for kNN Queries on Road Networks.</i>
-<br>Proc. of the 22nd International Conference on Database Systems for Advanced Applications [<a href='https://bitbucket.org/tenindra/rn-obj-search'>Code</a>] [<a href='https://tenindra.com/assets/pdf/2017_DASFAA_kNN.pdf'>Paper</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@inproceedings{abey2017efficient,
+<br>Proc. of the 22nd International Conference on Database Systems for Advanced Applications [<a href='https://github.com/tenindra/rn-obj-search'>Code</a>] [<a href='https://tenindra.com/assets/pdf/2017_DASFAA_kNN.pdf'>Paper</a>] <details class="bib"><summary>[BibTeX]</summary>{% raw %}<pre><code>@inproceedings{abey2017efficient,
   title     = {Efficient Landmark-Based Candidate Generation for {kNN} Queries on Road Networks},
   author    = {Abeywickrama, Tenindra and Cheema, Muhammad Aamir},
   booktitle = {Proceedings of the 22nd International Conference on Database Systems for Advanced Applications},
